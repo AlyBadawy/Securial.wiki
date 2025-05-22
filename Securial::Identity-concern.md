@@ -15,6 +15,7 @@ Once the concern is included:
 
 - `before_action :authenticate_user!` runs by default
 - `current_user` is available in controllers and views
+- `skip_authentication!` helpers to allow access to public paths
 - `authenticate_admin!` guards admin-only actions
 
 ---
@@ -24,8 +25,6 @@ Once the concern is included:
 ### 1. Automatic Inclusion (No Manual Setup Required)
 
 The concern is auto-included in the ApplicationController of the host application. you don't need to manually include it.
-
-
 
 ---
 
@@ -70,6 +69,7 @@ end
 `authenticate_admin!` will return a `403 Forbidden` response if the current user is not an admin.
 
 > Note: Authentication is required to run on the actions where admin access is required.
+
 > You can NOT hook an action with `before_action :authenticate_admin!, only: :admin_action` if you have already excluded this action from authentication with `skip_authentication! only: : admin_action` 
 
 ---
