@@ -39,4 +39,28 @@ Control how session management is handled:
 
 - `session_algorithm`: Choose the signing algorithm (:hs256, :hs384, :hs512).
 
-Read more about sessions and authorization in the [Wiki › Authentication](Authentication)
+Read more about sessions and authentication in the [Wiki › Authentication](Authentication)
+
+## 📬 Mailer Configuration
+
+Settings related to email delivery:
+
+- `mailer_sender`: Email address used to send all Securial-generated emails (e.g., password resets).
+
+## 🔐 Password Configuration
+
+Security-related settings for password management:
+
+- `password_reset_email_subject`: Subject line for password reset emails.
+- `password_min_length`: Minimum length for user passwords.
+- `password_max_length`: Maximum allowable length for passwords.
+- `password_complexity`: Regex used to validate password strength.
+- `password_expires_in`: Duration after which a password must be changed.
+- `reset_password_token_expires_in`: Duration for which a password reset token remains valid.
+- `reset_password_token_secret`: Secret used to sign reset tokens.
+
+Read more about passwords and authentication in the [Wiki › Authentication](Authentication)
+
+---
+
+For advanced use cases or further customization, refer to the source code or [open an issue](../../issues/new) on the GitHub repository.
