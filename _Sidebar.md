@@ -12,7 +12,7 @@
 - 🪪 [[Securial::Identity Concern]]
 
 ## ⚙️ Internals
-- 🧬 [[Database]](Database)
+- 🧬 [[Database]]
 - 🚨 [[Errors]]
 - ⚙️ [[Generators]]
 
