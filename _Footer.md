@@ -6,4 +6,5 @@
 
 ---
 [![Gem Version](https://badge.fury.io/rb/securial.svg)](https://badge.fury.io/rb/securial)
+
 [⬅ Back to Wiki Home](https://github.com/AlyBadawy/Securial/wiki)
