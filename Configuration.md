@@ -63,4 +63,4 @@ Read more about passwords and authentication in the [Wiki › Authentication](Au
 
 ---
 
-For advanced use cases or further customization, refer to the source code or [open an issue](../../issues/new) on the GitHub repository.
+For advanced use cases or further customization, refer to the source code or [open an issue](../issues/new) on the GitHub repository.
