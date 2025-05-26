@@ -5,6 +5,6 @@
 📖 Need help? See the [FAQ](https://github.com/AlyBadawy/Securial/wiki/FAQ) or open an [issue](https://github.com/AlyBadawy/Securial/issues).
 
 ---
-[![Gem Version](https://badge.fury.io/rb/securial.svg)](https://badge.fury.io/rb/securial)
+[![Gem Version](https://img.shields.io/gem/v/securial?logo=rubygems&logoColor=ffffff&logoSize=auto&label=version&color=violet&cacheSeconds=120)](https://rubygems.org/gems/securial)
 
 [⬅ Back to Wiki Home](https://github.com/AlyBadawy/Securial/wiki)
