@@ -14,7 +14,35 @@ Welcome to **Securial**! This guide will walk you through installing and setting
 
 ---
 
-## 🧩 Step 1: Add the Gem
+## 🚀 Creating a new Rails application with Securial Pre-Installed
+
+To streamline the creation of new Rails apps with Securial ready out-of-the-box, you can use the securial new command.
+
+Example usage:
+```bash
+$ gem install securial
+$ securial new myapp
+```
+
+You can also pass rails parameters to Securial like:
+```bash
+$ securial new myapp --api --database=postgresql
+```
+
+This will:
+
+- Create a new Rails app named myapp with the given Rails options (--api, --database=postgresql, etc.)
+- Add gem "securial" to the new app's Gemfile
+- Run `bundle install` inside the new app directory
+- Run the `securial:install` generator to set up Securial files and configurations
+- Run database migrations
+- Mount Securial automatically in the app
+
+This command simplifies bootstrapping new Rails projects that require authentication and access control powered by Securial.
+
+## 🔧 Adding Securial to an existing Rails application:
+
+### 🧩 Step 1: Add the Gem
 
 Add Securial to your application's `Gemfile`:
 
@@ -30,7 +58,7 @@ bundle install
 
 ---
 
-## ⚙️ Step 2: Run the Installer
+### ⚙️ Step 2: Run the Installer
 
 Run the install generator:
 
@@ -47,7 +75,7 @@ This will:
 
 ---
 
-## 🔀 Step 3: Mount the Engine
+### 🔀 Step 3: Mount the Engine
 
 Open your `config/routes.rb` file and add the following inside the block:
 
@@ -61,7 +89,7 @@ This mounts the Securial engine at `/securial`.
 
 ---
 
-## 🗄️ Step 4: Run Migrations
+### 🗄️ Step 4: Run Migrations
 
 Run your database migrations:
 
@@ -73,7 +101,7 @@ Securial uses **UUIDv7** primary keys, stored as **strings** for maximum compati
 
 ---
 
-## 🧪 Step 5: Verify Installation
+### 🧪 Step 5: Verify Installation
 
 Start your Rails server:
 
