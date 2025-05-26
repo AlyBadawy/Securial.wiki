@@ -1,6 +1,52 @@
 # 🗂️ Database
 
-### Database IDs
+Securial is **database engine agnostic**, meaning it works with any database supported by ActiveRecord. Whether you're using PostgreSQL, MySQL, SQLite, or another database adapter, Securial can integrate seamlessly.
+
+---
+
+## 🔌 Migration Integration
+
+When you install the Securial engine, its database migration files are automatically copied to your host Rails application under:
+
+```
+db/migrate/
+```
+
+This allows you to run migrations in your app just like any other Rails migrations, giving you full control and visibility.
+
+---
+
+## 📦 Setting Up the Database
+
+To prepare your database for use with Securial, follow these steps:
+
+1. **Create the database** (if it doesn't already exist):
+
+    ````bash
+    rails db:create
+    ````
+
+2. **Run the migrations** (including those from Securial):
+
+    ````bash
+    rails db:migrate
+    ````
+
+---
+
+## 💡 Notes
+
+- You can edit the copied migration files before running them if you need to customize any fields or indexes.
+- If you upgrade the Securial gem and new migrations are introduced, you may need to re-run:
+
+    ````bash
+    bin/rails securial:install:migrations
+    ````
+
+    This will copy any new migrations that haven’t already been added to your app.
+- Securial does **not** manage its own schema or maintain separate tables within the engine. All data is fully integrated into your host application’s schema.
+
+## Database IDs
 
 Securial uses UUIDv7 for all model primary keys. These IDs are stored as strings to ensure compatibility across all database adapters. The migrations automatically set up the correct column types:
 
@@ -18,4 +64,8 @@ end
 - Compatible with all major database adapters (PostgreSQL, MySQL, SQLite)
 - No need for database-specific UUID extensions
 
-> Note: The IDs are automatically generated when creating new records - you don't need to handle UUID generation manually.
+> 💡 Note: The IDs are automatically generated when creating new records - you don't need to handle UUID generation manually.
+
+---
+
+For questions or issues related to database setup, please refer to the documentation or [open an issue](../issues/new) on GitHub.
