@@ -6,9 +6,9 @@ Welcome to **Securial**! This guide will walk you through installing and setting
 
 ## ✅ Requirements
 
-- **Ruby** 3.4.1 or higher
-- **Rails** 8.0 or higher (API-only or full-stack)
-- Works with **PostgreSQL**, **MySQL**, or **SQLite**
+- **Ruby** 3.4.1 or higher  
+- **Rails** 8.0 or higher (API-only or full-stack)  
+- Compatible with **PostgreSQL**, **MySQL**, or **SQLite**
 
 > No special UUID extensions are needed – Securial handles UUIDv7 as string-based IDs internally.
 
@@ -47,19 +47,21 @@ This will:
 
 ---
 
-## 🛠 What You Get
+## 🔀 Step 3: Mount the Engine
 
-After running the installer, your app will include:
+Open your `config/routes.rb` file and add the following inside the block:
 
-- A namespaced, mountable engine (default path: `/securial`)
-- A powerful authentication system using JWT, sessions, and tokens
-- Configurable logging, session settings, role management, and mailer options
+```ruby
+Rails.application.routes.draw do
+  mount Securial::Engine => "/securial"
+end
+```
 
-> Learn more about customization in the [Configuration](Configuration) page.
+This mounts the Securial engine at `/securial`.
 
 ---
 
-## 🗄️ Step 3: Run Migrations
+## 🗄️ Step 4: Run Migrations
 
 Run your database migrations:
 
@@ -67,11 +69,11 @@ Run your database migrations:
 rails db:migrate
 ```
 
-Securial uses **UUIDv7** primary keys, stored as **strings** for maximum compatibility.
+Securial uses **UUIDv7** primary keys, stored as **strings** for maximum compatibility. Read about UUIDv7 in [[Database]]
 
 ---
 
-## 🧪 Step 4: Verify Installation
+## 🧪 Step 5: Verify Installation
 
 Start your Rails server:
 
