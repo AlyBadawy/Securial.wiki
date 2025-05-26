@@ -1,6 +1,6 @@
 # 🗂️ Database
 
-###Database IDs
+### Database IDs
 
 Securial uses UUIDv7 for all model primary keys. These IDs are stored as strings to ensure compatibility across all database adapters. The migrations automatically set up the correct column types:
 
