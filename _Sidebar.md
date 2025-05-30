@@ -5,6 +5,7 @@
 - 📦 [[Installation]]
 - ⚙️ [[Configuration]]
 - ▶️ [[Usage]]
+- 🔧 [[Customization]]
 - 🧪 [[Testing and Development]]
 
 ## 🔐 Core Modules
