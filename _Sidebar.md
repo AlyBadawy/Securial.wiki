@@ -11,7 +11,7 @@
 ## 🔐 Core Modules
 - 🔐 [[Authentication]]
 - 👥 [[User Management]]
-- 🪪 [[Securial::Identity Concern]]
+- 🪪 [[Identity Concern]]
 
 ## ⚙️ Internals
 - 🧬 [[Database]]
