@@ -33,18 +33,18 @@ To prepare your database for use with Securial, follow these steps:
     ````
 
 ---
-
-## 💡 Notes
-
-- You can edit the copied migration files before running them if you need to customize any fields or indexes.
-- If you upgrade the Securial gem and new migrations are introduced, you may need to re-run:
-
-    ````bash
-    bin/rails securial:install:migrations
-    ````
-
-    This will copy any new migrations that haven’t already been added to your app.
-- Securial does **not** manage its own schema or maintain separate tables within the engine. All data is fully integrated into your host application’s schema.
+> [!TIP]
+> ## 💡 Notes
+>
+> - You can edit the copied migration files before running them if you need to customize any fields or indexes.
+> - If you upgrade the Securial gem and new migrations are introduced, you may need to re-run:
+>
+>    ````bash
+>    bin/rails securial:install:migrations
+>    ````
+>
+>    This will copy any new migrations that haven’t already been added to your app.
+> - Securial does **not** manage its own schema or maintain separate tables within the engine. All data is fully integrated into your host application’s schema.
 
 ## Database IDs
 
@@ -64,7 +64,8 @@ end
 - Compatible with all major database adapters (PostgreSQL, MySQL, SQLite)
 - No need for database-specific UUID extensions
 
-> 💡 Note: The IDs are automatically generated when creating new records - you don't need to handle UUID generation manually.
+> [!TIP]
+> The IDs are automatically generated when creating new records - you don't need to handle UUID generation manually.
 
 ---
 
