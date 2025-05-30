@@ -10,7 +10,7 @@ Welcome to **Securial**! This guide will walk you through installing and setting
 - **Rails** 8.0 or higher (API-only or full-stack)  
 - Compatible with **PostgreSQL**, **MySQL**, or **SQLite**
 
-> [!TIP]
+> [!NOTE]
 >
 > No special UUID extensions are needed – Securial handles UUIDv7 as string-based IDs internally.
 
