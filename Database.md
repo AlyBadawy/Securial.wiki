@@ -33,7 +33,7 @@ To prepare your database for use with Securial, follow these steps:
     ````
 
 ---
-> [!INFO]
+> [!NOTE]
 > ## 💡 Notes
 >
 > - You can edit the copied migration files before running them if you need to customize any fields or indexes.
@@ -64,7 +64,7 @@ end
 - Compatible with all major database adapters (PostgreSQL, MySQL, SQLite)
 - No need for database-specific UUID extensions
 
-> [!INFO]
+> [!NOTE]
 > The IDs are automatically generated when creating new records - you don't need to handle UUID generation manually.
 
 ---
