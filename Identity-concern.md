@@ -68,7 +68,7 @@ end
 
 `authenticate_admin!` will return a `403 Forbidden` response if the current user is not an admin.
 
-> [!TIP]
+> [!NOTE]
 > Authentication is required to run on the actions where admin access is required.
 
 > [!IMPORTANT]
