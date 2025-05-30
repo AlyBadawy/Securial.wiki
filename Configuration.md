@@ -6,7 +6,8 @@ config/initializers/securial.rb
 ```
 That file has information about how to configure Securial.
 
-> 💡 Note: Make sure to restart your Rails server after making changes to this file.
+> [!TIP]
+> Make sure to restart your Rails server after making changes to this file.
 
 ## 🔧 Logging Configuration
 
