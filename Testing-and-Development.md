@@ -58,9 +58,11 @@ RSpec specs are organized under the spec/ directory. You can find and extend the
 |spec/securial/|	Engine-specific tests|
 |spec/support/|	Shared helpers and config|
 
-> 🚫 Note: Securial does not use fixtures. It uses FactoryBot for creating test data.
+> [!IMPORTANT]
+> Securial does not use fixtures. It uses FactoryBot for creating test data.
 
-> 💡 Note: The FactoryBot factories are located at `/lib/securial/factories`
+> [!TIP]
+> The FactoryBot factories are located at `/lib/securial/factories`
 
 ### Example Request Spec
 
