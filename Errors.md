@@ -39,7 +39,8 @@ Errors are in the namespace `Securial::Sessions::Errors`
 | `SessionRevokedError` | Raised when a session token has been explicitly revoked|
 | `SessionExpiredError` | Raised when the session token has expired based on configured duration|
 
-> 🧠 **Note**: Each of these errors includes human-readable messages and symbolic error codes to support structured error handling in your controllers or API responses.
+> 🧠 **Note**:
+> Each of these errors includes human-readable messages and symbolic error codes to support structured error handling in your controllers or API responses.
 
 ---
 
