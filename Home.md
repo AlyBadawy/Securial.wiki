@@ -22,14 +22,12 @@ Designed with modern app development in mind, Securial includes secure session m
 
 Explore the modules and usage in more detail:
 
-- [Installation](https://github.com/AlyBadawy/Securial/wiki/Installation)
-- [Configuration](https://github.com/AlyBadawy/Securial/wiki/Configuration)
-- [Authentication](https://github.com/AlyBadawy/Securial/wiki/Authentication)
-- [User Management](https://github.com/AlyBadawy/Securial/wiki/User-Management)
-- [Securial::Identity concern](https://github.com/AlyBadawy/Securial/wiki/Securial::Identity-concern)
-- [Generators](https://github.com/AlyBadawy/Securial/wiki/Generators)
-- [Testing & Development](https://github.com/AlyBadawy/Securial/wiki/Testing-and-Development)
-- [FAQ](https://github.com/AlyBadawy/Securial/wiki/FAQ)
+- [[Installation]]
+- [[Configuration]]
+- [[Authentication]]
+- [[User Management]]
+- [[Identity concern]]
+- [[FAQ]]
 
 ---
 
