@@ -4,7 +4,7 @@
 - 🏠 [[Home]]
 - 📦 [[Installation]]
 - ⚙️ [[Configuration]]
-- ▶️ [[Usage]]
+- 😎 [[Usage]]
 - 🔧 [[Customization]]
 - 🧪 [[Testing and Development]]
 
