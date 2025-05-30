@@ -68,8 +68,10 @@ end
 
 `authenticate_admin!` will return a `403 Forbidden` response if the current user is not an admin.
 
-> Note: Authentication is required to run on the actions where admin access is required.
+> [!TIP]
+> Authentication is required to run on the actions where admin access is required.
 
+> [!IMPORTANT]
 > You can NOT hook an action with `before_action :authenticate_admin!, only: :admin_action` if you have already excluded this action from authentication with `skip_authentication! only: : admin_action` 
 
 ---
