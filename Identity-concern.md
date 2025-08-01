@@ -72,9 +72,10 @@ end
 > Authentication is required to run on the actions where admin access is required.
 
 > [!IMPORTANT]
-> You can NOT hook an action with `before_action :authenticate_admin!, only: :admin_action` if you have already excluded this action from authentication with `skip_authentication! only: : admin_action` 
+> You can NOT hook an action with `before_action :authenticate_admin!, only: :admin_action` if you have already excluded this action from authentication with `skip_authentication! only: : admin_action`
 
 ---
+
 ## 🧪 Testing Tips
 
 When writing specs, you will need to send the valid header for a user like this:
@@ -89,6 +90,7 @@ end
 ```
 
 Then you can test a controller action like:
+
 ```ruby
 get "/a_valid_url", headers: valid_headers
 ```
@@ -99,12 +101,18 @@ Or skip authentication with:
 skip_authentication!
 ```
 
+### 🧪 Testing
+
+In request specs, create a session using `SessionCreator`, then encode it with `AuthEncoder.encode(session)` and include it in the `Authorization` header to simulate an authenticated request.
+
 To test an admin role route, create the user like this:
+
 ```ruby
 signed_in_user = create(:securial_user, :admin)
 ```
 
 To test an invalid user session:
+
 ```ruby
 invalid_headers = { "Authorization" => "Bearer bad_token" }
 get "/a_valid_url", headers: invalid_headers

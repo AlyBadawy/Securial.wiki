@@ -6,13 +6,13 @@ This page addresses common questions about using and configuring the **Securial*
 
 ### 💡 What is Securial?
 
-Securial is a Rails engine that provides a complete, token-based authentication system with support for session management, role-based access, and password security out of the box.
+Securial is a mountable Rails engine that provides secure session token authentication, refresh tokens, role management and password policies for API‑driven applications. It allows you to integrate authentication quickly without reinventing the wheel.
 
 ---
 
-### 🛠️ Does Securial work with any database engine?
+### 🗄️ Which databases are supported?
 
-Yes. Securial is database engine agnostic. It supports **PostgreSQL**, **MySQL**, **SQLite**, or any other ActiveRecord-compatible database.
+Any ActiveRecord‑compatible database — PostgreSQL, MySQL, SQLite and others. Because Securial uses UUIDv7 string primary keys, no database extensions are required.
 
 ---
 
@@ -24,15 +24,7 @@ See the [Installation](./Installation) page for step-by-step instructions.
 
 ### ⚙️ Where do I configure Securial?
 
-After installation, an initializer is created at:
-
-```bash
-config/initializers/securial.rb
-```
-
-This file allows you to configure logging, session handling, password policies, and more. See the [Configuration](./Configuration) page for details.
-
----
+Edit `config/initializers/securial.rb` and set the options described on the [Configuration](Configuration.md) page. Make sure you set a strong `session_secret` and adjust other settings like session expiry and password policies.
 
 ### 🗃️ How do I apply the database migrations?
 
@@ -45,6 +37,18 @@ bin/rails db:migrate
 ```
 
 This sets up the necessary tables (users, roles, sessions, etc.) in your database.
+
+---
+
+### 🔁 How do I reset a password?
+
+Send a `POST` request to `/passwords/forgot_password` with the user’s email. Securial sends reset instructions if the email exists. Then call `/passwords/reset_password` with the reset token, new password and confirmation. Tokens expire after the duration configured by `reset_password_token_expires_in`.
+
+---
+
+### 🔐 Can I rotate my secrets?
+
+Yes. Changing `session_secret` will invalidate all existing session and refresh tokens. For zero‑downtime rotation you can support multiple secrets during the transition period.
 
 ---
 
@@ -62,7 +66,7 @@ If you change the `session_secret` configuration value, **all existing session t
 
 ### 👥 Can I define multiple admin roles?
 
-Currently, the `admin_role` setting accepts **only one role**. You can create additional role-specific access controls within your application logic if needed.
+Securial supports a single admin role specified by `admin_role`. You can create additional roles and enforce them in your own controllers, but only one role is treated as having full administrative privileges.
 
 ---
 

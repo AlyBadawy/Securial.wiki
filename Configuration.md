@@ -1,9 +1,9 @@
 # ⚙️ Configuration
 
-After installing the Securial engine (see the Installation page), an initializer file is created at:
-```
-config/initializers/securial.rb
-```
+Securial uses a simple initializer (`config/initializers/securial.rb`) to let you tweak its behaviour.
+
+When you run the installer (see the Installation page), this file is created for you. Inside it you call `Securial.configure` and set the options described below.
+
 That file has information about how to configure Securial.
 
 > [!TIP]
@@ -46,7 +46,7 @@ Read more about sessions and authentication in the [Wiki › Authentication](Aut
 
 Settings related to email delivery:
 
-- `mailer_sender`: Email address used to send all Securial-generated emails (e.g., password resets).
+Configure email notifications for events like sign‑up, sign‑in, account updates and password resets. Each notification type has an `*_enabled` flag and a custom subject line. Set `mailer_sender` to the address from which your notifications are sent.\
 
 ## 🔐 Password Configuration
 
@@ -61,6 +61,13 @@ Security-related settings for password management:
 - `reset_password_token_secret`: Secret used to sign reset tokens.
 
 Read more about passwords and authentication in the [Wiki › Authentication](Authentication)
+
+## 📑 Response formatting & security
+
+- **`response_keys_format`** – Choose how JSON keys are cased (`:snake_case`, `:lowerCamelCase`, `:UpperCamelCase`).
+- **`timestamps_in_response`** – Decide whether timestamps appear in API responses (`:all`, `:admins_only` or `:none`).
+- **`security_headers`** – Enforce HTTP security headers (`:strict`, `:default`, `:none`).
+- **Rate limiting** – Enable request rate limiting with `rate_limiting_enabled` and configure the maximum requests per minute and the response message.
 
 ---
 

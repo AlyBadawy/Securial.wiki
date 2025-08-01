@@ -6,8 +6,8 @@ Welcome to **Securial**! This guide will walk you through installing and setting
 
 ## ✅ Requirements
 
-- **Ruby** 3.4.1 or higher  
-- **Rails** 8.0 or higher (API-only or full-stack)  
+- **Ruby** 3.4.1 or higher
+- **Rails** 8.0 or higher (API-only or full-stack)
 - Compatible with **PostgreSQL**, **MySQL**, or **SQLite**
 
 > [!NOTE]
@@ -18,106 +18,62 @@ Welcome to **Securial**! This guide will walk you through installing and setting
 
 ## 🚀 Creating a new Rails application with Securial Pre-Installed
 
-To streamline the creation of new Rails apps with Securial ready out-of-the-box, you can use the securial new command.
+To streamline the creation of new Rails apps with Securial ready out‑of‑the‑box, you can use the `securial new` command:
 
-Example usage:
-```bash
-$ gem install securial
-$ securial new myapp
-```
+1. Install the gem (if not already installed):
 
-You can also pass rails parameters to Securial like:
-```bash
-$ securial new myapp --api --database=postgresql
-```
+   ```bash
+   gem install securial
+   ```
 
-This will:
+2. Create a new Rails app with Securial:
 
-- Create a new Rails app named myapp with the given Rails options (--api, --database=postgresql, etc.)
-- Add gem "securial" to the new app's Gemfile
-- Run `bundle install` inside the new app directory
-- Run the `securial:install` generator to set up Securial files and configurations
-- Run database migrations
-- Mount Securial automatically in the app
+   ```bash
+   securial new my_app
+   # or API‑only with a specific database
+   securial new my_api --api --database=postgresql
+   ```
 
-This command simplifies bootstrapping new Rails projects that require authentication and access control powered by Securial.
+   This command wraps `rails new`, adds Securial to your Gemfile, installs dependencies and runs the installer.
+
+3. Change into your new app and create the database:
+
+   ```bash
+   cd my_app
+   bin/rails db:create
+   bin/rails db:migrate
+   ```
+
+4. Start the server (`bin/rails s`) and visit `/securial/status`. A JSON response of `{ status: 'ok' }` confirms Securial is running.
 
 ## 🔧 Adding Securial to an existing Rails application:
 
-### 🧩 Step 1: Add the Gem
+1. Add Securial to your `Gemfile`:
 
-Add Securial to your application's `Gemfile`:
+   ```ruby
+   gem 'securial', '~> 2.1.6'
+   ```
 
-```ruby
-gem "securial"
-```
+   Run `bundle install`.
 
-Then install the gem:
+2. Run the installer:
 
-```bash
-bundle install
-```
+   ```bash
+   bin/rails generate securial:install
+   ```
 
----
+   This copies migrations, seeds a default admin role, creates an initializer (`config/initializers/securial.rb`) and sets up default JSON and mailer views.
 
-### ⚙️ Step 2: Run the Installer
+3. Mount the engine in `config/routes.rb` (adjust the path to your liking):
 
-Run the install generator:
+   ```ruby
+   Rails.application.routes.draw do
+     mount Securial::Engine => '/securial'
+     # … other routes …
+   end
+   ```
 
-```bash
-rails generate securial:install
-```
-
-This will:
-
-- Create an initializer at `config/initializers/securial.rb`
-- Copy all required migration files to your app
-- Set up the Securial log file at `log/securial.log`
-- Automatically include `Securial::Identity` in your `ApplicationController`
-
----
-
-### 🔀 Step 3: Mount the Engine
-
-Open your `config/routes.rb` file and add the following inside the block:
-
-```ruby
-Rails.application.routes.draw do
-  mount Securial::Engine => "/securial"
-end
-```
-
-This mounts the Securial engine at `/securial`.
-
----
-
-### 🗄️ Step 4: Run Migrations
-
-Run your database migrations:
-
-```bash
-rails db:migrate
-```
-
-Securial uses **UUIDv7** primary keys, stored as **strings** for maximum compatibility. Read about UUIDv7 in [[Database]]
-
----
-
-### 🧪 Step 5: Verify Installation
-
-Start your Rails server:
-
-```bash
-rails server
-```
-
-Test the engine by visiting:
-
-```
-GET /securial/status
-```
-
-A successful JSON response means Securial is ready to go.
+4. Run migrations (`bin/rails db:migrate`) and restart your server. Verify the `/securial/status` endpoint works.
 
 ---
 

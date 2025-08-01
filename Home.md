@@ -22,12 +22,21 @@ Designed with modern app development in mind, Securial includes secure session m
 
 Explore the modules and usage in more detail:
 
-- [[Installation]]
-- [[Configuration]]
-- [[Authentication]]
-- [[User Management]]
-- [[Identity concern]]
-- [[FAQ]]
+| Section                   | Description                                                                       |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| **Installation**          | Learn how to install and set up Securial in a new or existing Rails app.          |
+| **Configuration**         | Adjust settings like session expiration, mailer options and password policies.    |
+| **Usage**                 | Explore the API endpoints for login, registration, profile management and more.   |
+| **Authentication**        | Understand how sessions work and how to handle session tokens and refresh tokens. |
+| **User Management**       | Manage users, roles and permissions through admin endpoints.                      |
+| **Identity Concern**      | See how Securial hooks into your controllers to load the current user.            |
+| **Customization**         | Customize JSON responses and email templates with your own views.                 |
+| **Database & Migrations** | Learn about the engine’s migrations and UUID support.                             |
+| **Errors**                | See the types of errors Securial can raise and how to handle them.                |
+| **Testing & Development** | Tips for running tests and developing with the engine.                            |
+| **Release Workflow**      | Understand the branching strategy for contributing to Securial.                   |
+| **FAQ**                   | Answers to common questions about Securial.                                       |
+| **Tips & Best Practices** | Helpful guidance for using Securial securely and effectively.                     |
 
 ---
 

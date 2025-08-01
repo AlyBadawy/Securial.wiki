@@ -14,12 +14,12 @@ You must authenticate with a valid access token belonging to a user who has the 
 
 ## 📋 Users Endpoints
 
-| HTTP Verb | Path                              | Description               |
-|-----------|-----------------------------------|---------------------------|
-| GET       | /securial/superusers/users        | List all users            |
-| POST      | /securial/superusers/users        | Create a new user         |
-| PUT/PATCH | /securial/superusers/users/:id    | Update a user             |
-| DELETE    | /securial/superusers/users/:id    | Delete a user             |
+| HTTP Verb | Path                           | Description       |
+| --------- | ------------------------------ | ----------------- |
+| GET       | /securial/superusers/users     | List all users    |
+| POST      | /securial/superusers/users     | Create a new user |
+| PUT/PATCH | /securial/superusers/users/:id | Update a user     |
+| DELETE    | /securial/superusers/users/:id | Delete a user     |
 
 ### Example: Create User
 
@@ -38,21 +38,21 @@ curl -X POST http://localhost:3000/securial/superusers/users \
 
 ## 🎭 Roles Endpoints
 
-| HTTP Verb | Path                              | Description               |
-|-----------|-----------------------------------|---------------------------|
-| GET       | /securial/superusers/roles        | List roles                |
-| POST      | /securial/superusers/roles        | Create a new role         |
-| PUT/PATCH | /securial/superusers/roles/:id    | Update a role             |
-| DELETE    | /securial/superusers/roles/:id    | Delete a role             |
+| HTTP Verb | Path                           | Description       |
+| --------- | ------------------------------ | ----------------- |
+| GET       | /securial/superusers/roles     | List roles        |
+| POST      | /securial/superusers/roles     | Create a new role |
+| PUT/PATCH | /securial/superusers/roles/:id | Update a role     |
+| DELETE    | /securial/superusers/roles/:id | Delete a role     |
 
 ---
 
 ## 🎯 Role Assignment
 
-| HTTP Verb | Path                                                  | Description               |
-|-----------|-------------------------------------------------------|---------------------------|
-| POST      | /securial/superusers/role_assignments/assign          | Assign a role to a user   |
-| DELETE    | /securial/superusers/role_assignments/revoke          | Revoke a user's role      |
+| HTTP Verb | Path                                         | Description             |
+| --------- | -------------------------------------------- | ----------------------- |
+| POST      | /securial/superusers/role_assignments/assign | Assign a role to a user |
+| DELETE    | /securial/superusers/role_assignments/revoke | Revoke a user's role    |
 
 ### Example: Assign Role
 
@@ -84,12 +84,12 @@ curl -X DELETE http://localhost:3000/securial/superusers/role_assignments/revoke
 
 Securial returns standard HTTP status codes with JSON bodies. Here are common examples:
 
-| Status | Reason                       | Example Message                          |
-|--------|------------------------------|------------------------------------------|
-| 401    | Unauthorized                 | `{ "error": "Unauthorized" }`           |
-| 403    | Forbidden                    | `{ "error": "Forbidden" }`              |
-| 404    | Not Found                    | `{ "error": "User not found" }`         |
-| 422    | Validation Failed            | `{ "errors": { "email_address": ["is invalid"] } }` |
+| Status | Reason            | Example Message                                     |
+| ------ | ----------------- | --------------------------------------------------- |
+| 401    | Unauthorized      | `{ "error": "Unauthorized" }`                       |
+| 403    | Forbidden         | `{ "error": "Forbidden" }`                          |
+| 404    | Not Found         | `{ "error": "User not found" }`                     |
+| 422    | Validation Failed | `{ "errors": { "email_address": ["is invalid"] } }` |
 
 ---
 
