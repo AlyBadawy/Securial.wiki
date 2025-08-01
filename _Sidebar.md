@@ -16,7 +16,6 @@
 ## ⚙️ Internals
 - 🧬 [[Database]]
 - 🚨 [[Errors]]
-- ⚙️ [[Generators]]
 
 ## 📌 Other
 - ❓ [[FAQ]]
