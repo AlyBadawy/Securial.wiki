@@ -1,12 +1,14 @@
 # Welcome to the Securial Wiki
 
+<img align="right" width="400" height="400" alt="Securial Logo"  src="https://github.com/user-attachments/assets/0950aba1-de3e-467d-a335-55f2fa47a8ac" />
+
 **Securial** is a modular, mountable Rails engine that provides a robust and extensible authentication and authorization system for API-only and full-stack Rails applications.
 
 Designed with modern app development in mind, Securial includes secure session management, JWT-based flows, and full support for API token authentication — all with clean, JSON-formatted responses.
 
 ---
 
-## 🔐 Key Features
+### 🔐 Key Features
 
 - 🔑 **JWT Authentication** — Secure stateless login for mobile and frontend clients
 - 🔁 **Refresh Token Support**
@@ -18,7 +20,7 @@ Designed with modern app development in mind, Securial includes secure session m
 
 ---
 
-## 📚 Documentation Overview
+### 📚 Documentation Overview
 
 Explore the modules and usage in more detail:
 
@@ -40,7 +42,7 @@ Explore the modules and usage in more detail:
 
 ---
 
-## 🧠 When to Use Securial
+### 🧠 When to Use Securial
 
 Securial is ideal if you're:
 
